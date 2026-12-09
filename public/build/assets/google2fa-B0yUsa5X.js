@@ -2,4 +2,4 @@ $(function(){const e=$("#google2fa");e.length&&e.on("change",function(){const t=
                             <p class="w-100 d-inline-block px-0">Semente: <span style="letter-spacing: .2rem; margin-left: 20px; font-weight: 700;">${a}</span></p>
                             <img src="data:image/png;base64,${o}" alt="QRCode" />
                         </div>`)},error:function(){alert("Falha ao atualizar o duplo fator de autenticação.")}})})});
-//# sourceMappingURL=google2fa-aoZ0ZBiJ.js.map
+//# sourceMappingURL=google2fa-B0yUsa5X.js.map

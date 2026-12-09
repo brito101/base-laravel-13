@@ -14,6 +14,7 @@ export default defineConfig({
                 'resources/js/address.js',
                 'resources/js/phone.js',
                 'resources/js/google2fa.js',
+                'resources/js/password.js',
             ],
             refresh: true,
         }),

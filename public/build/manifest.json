@@ -1,36 +1,42 @@
 {
   "resources/js/address.js": {
-    "file": "assets/address-BO-52L3Z.js",
+    "file": "assets/address-DojTSkjH.js",
     "name": "address",
     "src": "resources/js/address.js",
     "isEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-B5LdJB1A.js",
+    "file": "assets/app-B1pdPeQu.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true
   },
   "resources/js/company.js": {
-    "file": "assets/company-B8E9l_GK.js",
+    "file": "assets/company-CSlVNcb6.js",
     "name": "company",
     "src": "resources/js/company.js",
     "isEntry": true
   },
   "resources/js/google2fa.js": {
-    "file": "assets/google2fa-aoZ0ZBiJ.js",
+    "file": "assets/google2fa-B0yUsa5X.js",
     "name": "google2fa",
     "src": "resources/js/google2fa.js",
     "isEntry": true
   },
+  "resources/js/password.js": {
+    "file": "assets/password-CrJR3h75.js",
+    "name": "password",
+    "src": "resources/js/password.js",
+    "isEntry": true
+  },
   "resources/js/phone.js": {
-    "file": "assets/phone-CVs0g1BW.js",
+    "file": "assets/phone-DYzaQJoX.js",
     "name": "phone",
     "src": "resources/js/phone.js",
     "isEntry": true
   },
   "resources/sass/app.scss": {
-    "file": "assets/app-B2-o0Uje.css",
+    "file": "assets/app-DEOCUIN6.css",
     "src": "resources/sass/app.scss",
     "isEntry": true
   }
